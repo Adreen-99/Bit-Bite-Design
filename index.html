@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>BitBite Premium iOS Mockups</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+body{
+  background:#0F0F10;
+  color:white;
+  padding:60px 30px 120px;
+}
+
+h1{
+  text-align:center;
+  font-size:52px;
+  margin-bottom:20px;
+  font-weight:900;
+}
+
+.subtitle{
+  text-align:center;
+  max-width:900px;
+  margin:auto;
+  color:#999;
+  line-height:1.8;
+  margin-bottom:70px;
+  font-size:18px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(450px,1fr));
+  gap:70px;
+}
+
+.screen-block{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.screen-label{
+  width:375px;
+  margin-bottom:22px;
+}
+
+.screen-label h2{
+  font-size:22px;
+  margin-bottom:12px;
+  font-weight:800;
+}
+
+.meta{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  color:#bbb;
+  font-size:14px;
+  line-height:1.6;
+}
+
+.meta span{
+  color:#F7931A;
+  font-weight:700;
+}
+
+.phone{
+  width:375px;
+  height:812px;
+  background:#FAFAF7;
+  border-radius:55px;
+  position:relative;
+  overflow:hidden;
+  border:12px solid #1C1C1E;
+  box-shadow:
+  0 30px 80px rgba(0,0,0,0.45),
+  inset 0 0 0 2px rgba(255,255,255,0.05);
+}
+
+.notch{
+  position:absolute;
+  width:180px;
+  height:34px;
+  background:#1C1C1E;
+  top:0;
+  left:50%;
+  transform:translateX(-50%);
+  border-bottom-left-radius:20px;
+  border-bottom-right-radius:20px;
+  z-index:100;
+}
+
+.status{
+  height:44px;
+  padding:14px 24px 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:14px;
+  font-weight:700;
+  color:#111;
+}
+
+.content{
+  padding:10px 22px 100px;
+}
+
+.hero{
+  background:linear-gradient(135deg,#F7931A,#FF9D22);
+  border-radius:32px;
+  padding:28px;
+  color:white;
+  position:relative;
+  overflow:hidden;
+  margin-bottom:28px;
+}
+
+.hero::after{
+  content:'⚡';
+  position:absolute;
+  right:18px;
+  top:-10px;
+  font-size:110px;
+  opacity:0.08;
+}
+
+.hero h1{
+  text-align:left;
+  font-size:34px;
+  line-height:1.1;
+  margin-bottom:18px;
+}
+
+.hero p{
+  color:rgba(255,255,255,0.88);
+  line-height:1.6;
+  margin-bottom:20px;
+}
+
+.hero button{
+  background:#111;
+  color:white;
+  border:none;
+  padding:16px 22px;
+  border-radius:18px;
+  font-weight:800;
+}
+
+.search{
+  background:white;
+  padding:18px;
+  border-radius:22px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:26px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.search input{
+  border:none;
+  width:100%;
+  outline:none;
+  font-size:15px;
+}
+
+.section-title{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:18px;
+}
+
+.section-title h3{
+  font-size:24px;
+  color:#111;
+  font-weight:900;
+}
+
+.section-title span{
+  color:#F7931A;
+  font-weight:700;
+}
+
+.categories{
+  display:flex;
+  gap:14px;
+  overflow-x:auto;
+  margin-bottom:30px;
+}
+
+.categories::-webkit-scrollbar{
+  display:none;
+}
+
+.category{
+  min-width:88px;
+  background:white;
+  border-radius:24px;
+  padding:14px 10px;
+  text-align:center;
+  box-shadow:0 8px 18px rgba(0,0,0,0.05);
+}
+
+.category img{
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:10px;
+}
+
+.category p{
+  color:#111;
+  font-size:13px;
+  font-weight:700;
+}
+
+.card{
+  background:white;
+  border-radius:30px;
+  overflow:hidden;
+  margin-bottom:26px;
+  box-shadow:0 14px 35px rgba(0,0,0,0.06);
+}
+
+.card-image{
+  height:220px;
+  position:relative;
+}
+
+.card-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.badge{
+  position:absolute;
+  top:16px;
+  left:16px;
+  background:#22C55E;
+  color:white;
+  padding:10px 14px;
+  border-radius:50px;
+  font-size:12px;
+  font-weight:800;
+}
+
+.favorite{
+  position:absolute;
+  right:16px;
+  top:16px;
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  background:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:20px;
+}
+
+.card-body{
+  padding:22px;
+}
+
+.card-body h2{
+  color:#111;
+  font-size:28px;
+  margin-bottom:14px;
+  font-weight:900;
+}
+
+.meta-row{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:18px;
+}
+
+.meta-pill{
+  background:#F4F4F4;
+  padding:10px 14px;
+  border-radius:50px;
+  color:#666;
+  font-size:13px;
+  font-weight:700;
+}
+
+.description{
+  color:#777;
+  line-height:1.7;
+  margin-bottom:20px;
+  font-size:15px;
+}
+
+.bottom{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.green{
+  color:#22C55E;
+  font-weight:800;
+}
+
+.add{
+  width:58px;
+  height:58px;
+  border-radius:20px;
+  background:#F7931A;
+  border:none;
+  color:white;
+  font-size:30px;
+  font-weight:700;
+}
+
+.tracking{
+  background:white;
+  border-radius:32px;
+  padding:24px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.05);
+}
+
+.tracking h2{
+  color:#111;
+  margin-bottom:20px;
+  font-size:28px;
+  font-weight:900;
+}
+
+.timeline{
+  display:flex;
+  flex-direction:column;
+  gap:24px;
+}
+
+.step{
+  display:flex;
+  gap:16px;
+}
+
+.circle{
+  width:18px;
+  height:18px;
+  border-radius:50%;
+  background:#F7931A;
+  margin-top:6px;
+}
+
+.step-content h4{
+  color:#111;
+  margin-bottom:8px;
+}
+
+.step-content p{
+  color:#777;
+  line-height:1.5;
+}
+
+.cart{
+  position:absolute;
+  left:18px;
+  right:18px;
+  bottom:88px;
+  background:#111;
+  color:white;
+  border-radius:28px;
+  padding:18px 22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 15px 35px rgba(0,0,0,0.25);
+}
+
+.cart button{
+  background:#F7931A;
+  color:white;
+  border:none;
+  padding:16px 20px;
+  border-radius:18px;
+  font-weight:800;
+}
+
+.nav{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  height:84px;
+  background:white;
+  border-top:1px solid #eee;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+}
+
+.nav-item{
+  text-align:center;
+  color:#888;
+  font-size:12px;
+  font-weight:700;
+}
+
+.nav-item.active{
+  color:#F7931A;
+}
+
+.icon{
+  font-size:24px;
+  margin-bottom:6px;
+}
+
+.summary{
+  margin-top:100px;
+}
+
+.summary h2{
+  text-align:center;
+  font-size:42px;
+  margin-bottom:40px;
+  font-weight:900;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  background:#151515;
+  border-radius:24px;
+  overflow:hidden;
+}
+
+th{
+  background:#F7931A;
+  padding:22px;
+  text-align:left;
+  font-size:15px;
+}
+
+td{
+  padding:22px;
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  color:#ccc;
+  line-height:1.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>BitBite Premium iOS Mockups</h1>
+
+<p class="subtitle">
+A modern African-first food delivery experience designed around speed,
+trust, affordability, emotional warmth, and Bitcoin-native payments.
+Each screen solves a core Job To Be Done discovered during user interviews.
+</p>
+
+<div class="grid">
+
+<!-- SCREEN 1 -->
+
+<div class="screen-block">
+
+<div class="screen-label">
+<h2>01 — Home Discovery</h2>
+
+<div class="meta">
+<div><span>Jobs solved:</span> Discover affordable food quickly with minimal effort</div>
+<div><span>Design decision:</span> Large food imagery and strong hierarchy reduce cognitive load while hungry users browse.</div>
+</div>
+</div>
+
+<div class="phone">
+
+<div class="notch"></div>
+
+<div class="status">
+<div>9:41</div>
+<div>📶 🔋</div>
+</div>
+
+<div class="content">
+
+<div class="hero">
+<h1>Hungry in Nairobi? 🍔</h1>
+
+<p>
+Get hot meals delivered in minutes.
+Pay with Bitcoin ⚡ and earn cashback rewards instantly.
+</p>
+
+<button>Order Food</button>
+</div>
+
+<div class="search">
+🔍
+<input placeholder="Search burgers, fries, pizza..." />
+</div>
+
+<div class="section-title">
+<h3>Popular</h3>
+<span>See all</span>
+</div>
+
+<div class="categories">
+
+<div class="category">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=500">
+<p>Burgers</p>
+</div>
+
+<div class="category">
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=500">
+<p>Pizza</p>
+</div>
+
+<div class="category">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=500">
+<p>Pilau</p>
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="card-image">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1200">
+<div class="badge">Free Delivery</div>
+<div class="favorite">♡</div>
+</div>
+
+<div class="card-body">
+
+<h2>Burger Hub</h2>
+
+<div class="meta-row">
+<div class="meta-pill">⭐ 4.9</div>
+<div class="meta-pill">20 mins</div>
+<div class="meta-pill">KES 99 delivery</div>
+</div>
+
+<p class="description">
+Brian from Rongai ordered here 3 times this week.
+Known for crispy fries and juicy double burgers.
+</p>
+
+<div class="bottom">
+<div class="green">Bitcoin cashback ⚡</div>
+<button class="add">+</button>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="nav">
+
+<div class="nav-item active">
+<div class="icon">🏠</div>
+Home
+</div>
+
+<div class="nav-item">
+<div class="icon">🔍</div>
+Search
+</div>
+
+<div class="nav-item">
+<div class="icon">🧾</div>
+Orders
+</div>
+
+<div class="nav-item">
+<div class="icon">👤</div>
+Profile
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SCREEN 2 -->
+
+<div class="screen-block">
+
+<div class="screen-label">
+<h2>02 — Restaurant Menu</h2>
+
+<div class="meta">
+<div><span>Jobs solved:</span> Decide quickly what to order without confusion</div>
+<div><span>Design decision:</span> Sticky visual hierarchy prioritizes food imagery, price transparency, and fast add-to-cart actions.</div>
+</div>
+</div>
+
+<div class="phone">
+
+<div class="notch"></div>
+
+<div class="status">
+<div>9:41</div>
+<div>📶 🔋</div>
+</div>
+
+<div class="content">
+
+<div class="card">
+
+<div class="card-image">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200">
+<div class="badge">Trending 🔥</div>
+</div>
+
+<div class="card-body">
+
+<h2>Mama Oliech Kitchen</h2>
+
+<div class="meta-row">
+<div class="meta-pill">⭐ 4.8</div>
+<div class="meta-pill">25 mins</div>
+<div class="meta-pill">KES 79 delivery</div>
+</div>
+
+<p class="description">
+Authentic Kenyan meals prepared fresh daily near Westlands.
+Popular with office workers during lunch hours.
+</p>
+
+</div>
+
+</div>
+
+<div class="section-title">
+<h3>Popular Meals</h3>
+</div>
+
+<div class="card">
+
+<div class="card-image">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200">
+</div>
+
+<div class="card-body">
+
+<h2>Beef Pilau</h2>
+
+<div class="meta-row">
+<div class="meta-pill">KES 420</div>
+<div class="meta-pill">Best Seller</div>
+</div>
+
+<p class="description">
+Slow-cooked pilau with tender beef and fresh kachumbari.
+Ordered most by Sharon in Westlands.
+</p>
+
+<div class="bottom">
+<div class="green">Ready in 15 mins</div>
+<button class="add">+</button>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="cart">
+<div>
+<h3>KES 840</h3>
+<p>2 items added</p>
+</div>
+
+<button>Checkout</button>
+</div>
+
+<div class="nav">
+
+<div class="nav-item active">
+<div class="icon">🏠</div>
+Home
+</div>
+
+<div class="nav-item">
+<div class="icon">🔍</div>
+Search
+</div>
+
+<div class="nav-item">
+<div class="icon">🧾</div>
+Orders
+</div>
+
+<div class="nav-item">
+<div class="icon">👤</div>
+Profile
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SCREEN 3 -->
+
+<div class="screen-block">
+
+<div class="screen-label">
+<h2>03 — Live Tracking</h2>
+
+<div class="meta">
+<div><span>Jobs solved:</span> Reduce delivery anxiety and build trust</div>
+<div><span>Design decision:</span> Timeline progress and rider visibility reassure users emotionally throughout waiting periods.</div>
+</div>
+</div>
+
+<div class="phone">
+
+<div class="notch"></div>
+
+<div class="status">
+<div>9:41</div>
+<div>📶 🔋</div>
+</div>
+
+<div class="content">
+
+<div class="tracking">
+
+<h2>Your food is on the way 🛵</h2>
+
+<div class="timeline">
+
+<div class="step">
+
+<div class="circle"></div>
+
+<div class="step-content">
+<h4>Order confirmed</h4>
+<p>
+Mama Oliech Kitchen accepted your order at 12:14 PM.
+</p>
+</div>
+
+</div>
+
+<div class="step">
+
+<div class="circle"></div>
+
+<div class="step-content">
+<h4>Preparing your meal 👨🏾‍🍳</h4>
+<p>
+Fresh pilau and fries are currently being prepared.
+</p>
+</div>
+
+</div>
+
+<div class="step">
+
+<div class="circle"></div>
+
+<div class="step-content">
+<h4>Kevin picked up your order</h4>
+<p>
+Rider Kevin Mwangi is 8 minutes away from your location in Kilimani.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div style="
+background:#111;
+border-radius:28px;
+padding:24px;
+margin-top:28px;
+color:white;
+">
+
+<h2 style="margin-bottom:16px;">Rider Details</h2>
+
+<p style="line-height:1.7;color:#bbb;">
+Kevin Mwangi • Honda CB125 • KME 238K
+</p>
+
+<div style="
+margin-top:18px;
+display:flex;
+gap:14px;
+">
+
+<button style="
+flex:1;
+padding:16px;
+border:none;
+border-radius:18px;
+background:#F7931A;
+color:white;
+font-weight:800;
+">
+Call Rider
+</button>
+
+<button style="
+flex:1;
+padding:16px;
+border:none;
+border-radius:18px;
+background:#222;
+color:white;
+font-weight:800;
+">
+Message
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="nav">
+
+<div class="nav-item">
+<div class="icon">🏠</div>
+Home
+</div>
+
+<div class="nav-item">
+<div class="icon">🔍</div>
+Search
+</div>
+
+<div class="nav-item active">
+<div class="icon">🧾</div>
+Orders
+</div>
+
+<div class="nav-item">
+<div class="icon">👤</div>
+Profile
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- SUMMARY -->
+
+<div class="summary">
+
+<h2>Screen-to-JTBD Mapping</h2>
+
+<table>
+
+<tr>
+<th>Screen</th>
+<th>Primary Job To Be Done</th>
+<th>UX Strategy</th>
+</tr>
+
+<tr>
+<td>Home Discovery</td>
+<td>Help users discover affordable food quickly with low cognitive effort</td>
+<td>Large imagery, simplified categories, one dominant CTA</td>
+</tr>
+
+<tr>
+<td>Restaurant Menu</td>
+<td>Help users confidently choose meals and checkout faster</td>
+<td>Clear hierarchy, transparent pricing, frictionless add-to-cart actions</td>
+</tr>
+
+<tr>
+<td>Live Tracking</td>
+<td>Reduce anxiety and increase trust after payment</td>
+<td>Real-time status visibility, rider identity, emotional reassurance</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>
